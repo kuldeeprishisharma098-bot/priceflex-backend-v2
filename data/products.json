@@ -1,0 +1,154 @@
+[
+  {
+    "_id": "1",
+    "name": "iPhone 15 Pro",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 124999,
+    "flipkartPrice": 122999,
+    "meeshoPrice": null,
+    "rating": 4.5,
+    "category": "Electronics"
+  },
+  {
+    "_id": "2",
+    "name": "Samsung Galaxy S24 Ultra",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 119999,
+    "flipkartPrice": 117999,
+    "meeshoPrice": null,
+    "rating": 4.7,
+    "category": "Electronics"
+  },
+  {
+    "_id": "3",
+    "name": "MacBook Pro 14\" M3",
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 189999,
+    "flipkartPrice": 187999,
+    "meeshoPrice": null,
+    "rating": 4.8,
+    "category": "Electronics"
+  },
+  {
+    "_id": "4",
+    "name": "Nike Air Max 270",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 8999,
+    "flipkartPrice": 8799,
+    "meeshoPrice": 8499,
+    "rating": 4.3,
+    "category": "Fashion"
+  },
+  {
+    "_id": "5",
+    "name": "Sony WH-1000XM5 Headphones",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 28999,
+    "flipkartPrice": 27999,
+    "meeshoPrice": null,
+    "rating": 4.6,
+    "category": "Electronics"
+  },
+  {
+    "_id": "6",
+    "name": "OnePlus 12",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 64999,
+    "flipkartPrice": 63999,
+    "meeshoPrice": null,
+    "rating": 4.4,
+    "category": "Electronics"
+  },
+  {
+    "_id": "7",
+    "name": "Adidas Ultraboost 22",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 12999,
+    "flipkartPrice": 12499,
+    "meeshoPrice": 11999,
+    "rating": 4.5,
+    "category": "Fashion"
+  },
+  {
+    "_id": "8",
+    "name": "Dell XPS 15 Laptop",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 149999,
+    "flipkartPrice": 147999,
+    "meeshoPrice": null,
+    "rating": 4.6,
+    "category": "Electronics"
+  },
+  {
+    "_id": "9",
+    "name": "Apple AirPods Pro 2",
+    "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 24999,
+    "flipkartPrice": 23999,
+    "meeshoPrice": null,
+    "rating": 4.7,
+    "category": "Electronics"
+  },
+  {
+    "_id": "10",
+    "name": "Samsung 55\" QLED TV",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 89999,
+    "flipkartPrice": 87999,
+    "meeshoPrice": null,
+    "rating": 4.5,
+    "category": "Electronics"
+  },
+  {
+    "_id": "11",
+    "name": "Levi's 501 Jeans",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 2999,
+    "flipkartPrice": 2799,
+    "meeshoPrice": 2499,
+    "rating": 4.2,
+    "category": "Fashion"
+  },
+  {
+    "_id": "12",
+    "name": "LG Refrigerator 260L",
+    "image": "https://images.unsplash.com/photo-1571175443880-49e1d25bb2ae?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 24999,
+    "flipkartPrice": 23999,
+    "meeshoPrice": null,
+    "rating": 4.3,
+    "category": "Home"
+  },
+  {
+    "_id": "13",
+    "name": "Canon EOS R6 Camera",
+    "image": "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 189999,
+    "flipkartPrice": 184999,
+    "meeshoPrice": null,
+    "rating": 4.8,
+    "category": "Electronics"
+  },
+  {
+    "_id": "14",
+    "name": "Nike Dri-FIT T-Shirt",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 1299,
+    "flipkartPrice": 1199,
+    "meeshoPrice": 999,
+    "rating": 4.1,
+    "category": "Fashion"
+  },
+  {
+    "_id": "15",
+    "name": "HP LaserJet Printer",
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=500&h=500&fit=crop&q=80",
+    "amazonPrice": 14999,
+    "flipkartPrice": 14499,
+    "meeshoPrice": null,
+    "rating": 4.0,
+    "category": "Electronics"
+  }
+]
+
+
